@@ -1,11 +1,13 @@
 # FoodPrice NG Dashboard Starter
 
 ## Files
+
 - `app.py`: Streamlit dashboard source code
 - `requirements.txt`: Python packages required
 - Put `FoodPrice_NG_Synthetic_Demo_Data_2007_2026.xlsx` in this same folder.
 
 ## Run locally
+
 1. Install Python 3.10 or newer.
 2. Open a terminal/Command Prompt in this folder.
 3. Create a virtual environment (recommended):
@@ -18,6 +20,7 @@
 Alternatively, upload the Excel workbook using the dashboard's sidebar file uploader.
 
 ## Dashboard features
+
 - Date, state, market and commodity filters
 - Latest-month summary metrics
 - Commodity price trends
@@ -28,9 +31,11 @@ Alternatively, upload the Excel workbook using the dashboard's sidebar file uplo
 - Explicit synthetic-data warning
 
 ## Important data note
+
 All records in the provided workbook are synthetic. They are not World Bank data or verified market prices. Keep the simulation warning visible until you replace the data with verified observations.
 
 ## Suggested next improvements
+
 - Add an accurate Nigeria state-boundary GeoJSON map.
 - Connect an approved data ingestion pipeline and database.
 - Add unit-normalized prices before comparing commodities with different pack sizes.
